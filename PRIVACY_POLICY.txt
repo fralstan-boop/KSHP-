@@ -1,0 +1,174 @@
+KSHETRAPĀL PRIVACY POLICY
+
+Last Updated: 14 June 2026
+
+1. INTRODUCTION
+
+This Privacy Policy explains how Kshetrapāl collects, processes, and stores information.
+
+Kshetrapāl is operated by HAYANURA (hayanura_off) for the protection and management of the Hayaland Discord community.
+
+--------------------------------------------------
+
+2. INFORMATION COLLECTED
+
+Kshetrapāl collects information necessary for security, verification, and community functionality.
+
+Collected information may include:
+
+DISCORD INFORMATION:
+
+- Discord user ID
+- Username/display name
+- Account creation date
+- Verification status
+
+SECURITY INFORMATION:
+
+Kshetrapāl collects device and browser security signals used for abuse prevention.
+
+These signals may include:
+
+- Browser characteristics
+- Device environment information
+- Verification behavior patterns
+- Security fingerprints
+- Network security indicators
+
+NETWORK INFORMATION:
+
+Kshetrapāl may process:
+
+- Hashed IP identifiers
+- VPN/proxy detection results
+- Network reputation signals
+
+Raw IP addresses are not used for public display.
+
+--------------------------------------------------
+
+3. HOW DATA IS USED
+
+Information is used for:
+
+- Detecting alternate account abuse
+- Preventing raids
+- Preventing verification bypass attempts
+- Identifying suspicious activity
+- Protecting Hayaland users
+- Improving security systems
+- Providing community features
+
+Collected data is not sold.
+
+--------------------------------------------------
+
+4. AUTOMATED DECISION SYSTEMS
+
+Kshetrapāl uses automated security scoring systems.
+
+These systems may:
+
+- Approve verification
+- Deny suspicious verification attempts
+- Flag users for review
+
+Automated decisions are based on multiple security indicators.
+
+The Hayaland owner may manually review decisions.
+
+--------------------------------------------------
+
+5. DATA STORAGE PERIOD
+
+Security information is stored for as long as Hayaland determines necessary for:
+
+- Abuse prevention
+- Security history
+- Repeat attack detection
+- Community protection
+
+Users may request deletion of their information.
+
+However, certain security records may be retained when required to prevent abuse or protect the community.
+
+--------------------------------------------------
+
+6. WHO CAN ACCESS DATA
+
+Verification and security data access is restricted to:
+
+- The Hayaland owner
+- Required system processes
+
+Security information is not publicly available.
+
+--------------------------------------------------
+
+7. AUTO MESSENGER DATA
+
+Auto Messenger may process:
+
+- Message activity statistics
+- Community activity levels
+- Engagement patterns
+
+It does not collect or store private Discord messages.
+
+--------------------------------------------------
+
+8. PUBLIC PORTAL DATA
+
+Hayaland portal features may display public community information such as:
+
+- Statistics
+- Announcements
+- Events
+- Election information
+- Public community data
+
+Private verification security information is not shown publicly.
+
+--------------------------------------------------
+
+9. SECURITY
+
+Reasonable measures are taken to protect stored information.
+
+However, no digital system can guarantee absolute security.
+
+--------------------------------------------------
+
+10. THIRD-PARTY SERVICES
+
+Kshetrapāl operates through Discord and may rely on external infrastructure required for hosting and operation.
+
+Use of Discord remains subject to Discord's own policies.
+
+--------------------------------------------------
+
+11. CHANGES TO THIS POLICY
+
+This Privacy Policy may change as Kshetrapāl evolves.
+
+Updates may occur when:
+
+- New features are added
+- Security systems change
+- Community requirements evolve
+
+--------------------------------------------------
+
+12. CONTACT AND APPEALS
+
+For privacy questions, data requests, or verification appeals:
+
+Discord Server:
+https://dsc.gg/hayanura
+
+Operator:
+HAYANURA (hayanura_off)
+
+--------------------------------------------------
+
+END OF PRIVACY POLICY

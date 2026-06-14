@@ -1,0 +1,165 @@
+KSHETRAPĀL TERMS OF SERVICE
+
+Last Updated: 14 June 2026
+
+1. INTRODUCTION
+
+Welcome to Kshetrapāl.
+
+Kshetrapāl is a Discord-based security, verification, moderation assistance, and community infrastructure system created and operated by HAYANURA (hayanura_off) exclusively for the Hayaland community.
+
+By using Kshetrapāl services, including verification systems, Discord bot features, Hayaland portals, and connected services, you agree to these Terms of Service.
+
+If you do not agree with these terms, you should not use Kshetrapāl services.
+
+--------------------------------------------------
+
+2. PURPOSE OF KSHETRAPĀL
+
+Kshetrapāl exists to protect Hayaland by providing:
+
+- Member verification systems
+- Alternate account and abuse detection
+- Raid and spam prevention assistance
+- Security intelligence tools
+- Community activity systems
+- Administrative management features
+- Hayaland digital infrastructure services
+
+Kshetrapāl is designed to maintain community safety and integrity.
+
+--------------------------------------------------
+
+3. ELIGIBILITY
+
+Users must:
+
+- Be at least 13 years old
+- Follow Discord's Terms of Service
+- Follow Hayaland community rules
+
+Users who attempt to abuse, bypass, manipulate, or attack Kshetrapāl systems may be denied access.
+
+--------------------------------------------------
+
+4. VERIFICATION SYSTEM
+
+Kshetrapāl may analyze verification attempts using automated security systems.
+
+Verification results may include:
+
+- Approval
+- Automatic denial
+- Security flagging for review
+
+Kshetrapāl may deny access when suspicious activity, abuse patterns, or security risks are detected.
+
+A failed verification does not always prove malicious activity. The Hayaland owner may manually review and override decisions when appropriate.
+
+--------------------------------------------------
+
+5. PROHIBITED ACTIONS
+
+Users may not:
+
+- Attempt to bypass verification checks
+- Create accounts for ban evasion or abuse
+- Manipulate security detection systems
+- Use automation tools to attack services
+- Exploit vulnerabilities
+- Attempt unauthorized access to administrative systems
+- Interfere with Kshetrapāl operations
+
+Violations may result in verification denial or moderation action.
+
+--------------------------------------------------
+
+6. AUTOMATED SECURITY SYSTEMS
+
+Kshetrapāl uses automated security analysis to protect Hayaland.
+
+These systems may evaluate:
+
+- Account characteristics
+- Verification patterns
+- Network security indicators
+- Device and browser security signals
+- Abuse indicators
+
+Security methods may change over time to improve protection.
+
+--------------------------------------------------
+
+7. ADMINISTRATOR ACCESS
+
+Security dashboards and verification intelligence are restricted to the Hayaland owner.
+
+Access to collected security information is limited and intended only for:
+
+- Security review
+- Abuse prevention
+- Community protection
+- System maintenance
+
+--------------------------------------------------
+
+8. AUTO MESSENGER SYSTEM
+
+Kshetrapāl includes community engagement systems such as Auto Messenger.
+
+These systems may analyze server activity patterns to improve community interaction.
+
+Auto Messenger does not access private Discord messages.
+
+--------------------------------------------------
+
+9. HAYALAND PORTAL SERVICES
+
+Kshetrapāl may power public Hayaland infrastructure including:
+
+- Public statistics
+- Community information
+- Announcements
+- Elections
+- Census systems
+- Governance-related features
+
+Additional systems may be added as Hayaland develops.
+
+--------------------------------------------------
+
+10. SERVICE AVAILABILITY
+
+Kshetrapāl is provided as-is.
+
+No guarantee is made that services will always be:
+
+- Available
+- Error-free
+- Uninterrupted
+
+Maintenance, updates, or technical issues may temporarily affect availability.
+
+--------------------------------------------------
+
+11. SYSTEM CHANGES
+
+Kshetrapāl may be updated, modified, or changed at any time.
+
+Features may be added, changed, restricted, or removed to improve security and functionality.
+
+--------------------------------------------------
+
+12. CONTACT
+
+For support, verification appeals, or questions:
+
+Discord Server:
+https://dsc.gg/hayanura
+
+Operator:
+HAYANURA (hayanura_off)
+
+--------------------------------------------------
+
+END OF TERMS OF SERVICE
